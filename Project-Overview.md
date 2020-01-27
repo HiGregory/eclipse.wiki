@@ -8,8 +8,3 @@ Poor air quality is something most urban residents experience regularly, but bec
 **Goal:** 
 In Miami, Florida the City of Miami and Microsoft Research are working to deploy these sensors for select use cases. The goal is to demonstrate and work with the City of Miami to help them in their climate resilience & sustainability efforts. The code for Miami was brought in to help support user testing for one specific use case.
 
-**Custom Hardware**
- ![image of Project Eclipse hardware](https://www.microsoft.com/en-us/research/uploads/prod/2019/05/eco_labels2.png)
-
-**Data Stack**
- ![image of Project Eclipse software](https://www.microsoft.com/en-us/research/uploads/prod/2019/05/Stack_1.png)
